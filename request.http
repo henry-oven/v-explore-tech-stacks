@@ -1,0 +1,12 @@
+@serverUrl=http://localhost:3001
+###
+
+GET {{serverUrl}}/email/1
+# Content-Type: application/json
+###
+
+GET {{serverUrl}}/notification/stream
+
+###
+
+GET {{serverUrl}}/notification/send
